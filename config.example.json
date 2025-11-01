@@ -1,0 +1,10 @@
+{
+  "recording_dir": "C:\\Videos",
+  "segment_duration": 600,
+  "max_segments": 24,
+  "framerate": 30,
+  "ffmpeg_path": "ffmpeg",
+  "use_datetime_filenames": true,
+  "inactivity_threshold": 300,
+  "capture_method": "ddagrab"
+}
